@@ -16,10 +16,29 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
-import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * AuthController da aplicação Flix.
+ *
+ * Para facilitar os testes das rotas de autenticação, há exemplos de comandos curl
+ * para registro e login em uma pasta chamada "curl-examples" na raiz do projeto.
+ *
+ * Exemplo de comando para registrar um usuário:
+ *
+ *   curl -X POST http://localhost:8080/auth/register \\
+ *     -H "Content-Type: application/json" \\
+ *     -d '{"name": "Renan", "email": "renanlessa@gmail.com", "password": "123"}'
+ *
+ * Exemplo de comando para login:
+ *
+ *   curl -X POST http://localhost:8080/auth/login \\
+ *     -H "Content-Type: application/json" \\
+ *     -d '{"email": "renanlessa@gmail.com", "password": "123"}'
+ *
+ * Estes comandos também estarão presentes nos scripts da pasta curl-examples.
+ */
 @RestController
 @RequestMapping("/auth")
 @RequiredArgsConstructor

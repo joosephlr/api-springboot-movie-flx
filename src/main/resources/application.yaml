@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: jdbc:postgresql://localhost:5432/flix
-    username: danilo
-    password: danilo
+    username: postgres
+    password: joselucas
     driver-class-name: org.postgresql.Driver
 
   jpa:
